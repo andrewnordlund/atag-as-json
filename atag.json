@@ -752,7 +752,7 @@
 												"ref_id" : "B.1.2.2",
 												"title" : "Copy-Paste Inside Authoring Tool (WCAG)",
 												"description" : "If the authoring tool supports copy and paste of structured content, then any accessibility information (WCAG) in the copied content is preserved when the authoring tool is both the source and destination of the copy-paste and the source and destination use the same web content technology.",
-												"level" : "A",
+												"level" : "A,AA,AAA",
 												"url_fragment" : "sc_b122",
 												"notes" : null,
 												"special_cases" : null
