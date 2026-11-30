@@ -677,8 +677,8 @@
 										},
 										{
 											"ref_id" : "B.1.1.2",
-											"title" : "Content Auto-Generation After Authoring Sessions (WCAG)",
-											"description" : "The authoring tool does not automatically generate web content after the end of an authoring session, or, authors can specify that the content be accessible web content (WCAG).",
+											"title" : "Content Auto-Generation During Authoring Sessions (WCAG)",
+											"description" : "If the authoring tool provides the functionality for automatically generating web content during an authoring session, then at least one of the following is true:",
 											"level" : "A,AA,AAA",
 											"url_fragment" : "sc_b112",
 											"notes" : [{"content" : "Automatic generation includes automatically selecting templates for authors."},{"content" : "This success criterion applies only to automatic processes specified by the authoring tool developer. It does not apply when author actions prevent generation of accessible web content (WCAG)."}],
